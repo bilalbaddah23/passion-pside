@@ -1,0 +1,338 @@
+{
+  "brand": "Passion Pside",
+  "handle": "passion.pside",
+  "instagram": "https://www.instagram.com/passion.pside/",
+  "contactMode": "whatsapp",
+  "phone": "96179066060",
+  "displayPhone": "+961 79 066 060",
+  "publicPhoneObserved": "96179066060",
+  "hours": "Confirm current visiting hours with the store",
+  "followersObserved": null,
+  "followersDisplay": "48K",
+  "latestVisiblePost": "2026-11-21",
+  "researchDate": "2026-11-22",
+  "profileBio": "• HOUSE OF FASHION •\nTrendy Men’s Fashion Store\nShowroom: Beirut, Bir Al Abed, 03032525\nTripoli, Al Nour square\nPublic WhatsApp link: wa.me/96179066060",
+  "bioLinks": [
+    "https://wa.me/96179066060"
+  ],
+  "branches": [
+    {
+      "name": "Beirut · Bir Al Abed",
+      "address": "Bir Al Abed, Beirut, Lebanon; confirm the exact visiting location with the store",
+      "phone": "9613032525",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Beirut%20%C2%B7%20Bir%20Al%20Abed"
+    },
+    {
+      "name": "Tripoli · Al Nour Square",
+      "address": "Al Nour Square, Tripoli, Lebanon; confirm the exact visiting location with the store",
+      "phone": "96179066060",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=Tripoli%20%C2%B7%20Al%20Nour%20Square"
+    }
+  ],
+  "about": "Passion Pside shares men’s fashion from its Beirut and Tripoli showrooms. Explore a photographed edit of outer layers, zip-neck knitwear, shirts and coordinated looks, save your favourites and contact the store to confirm the right piece for you.",
+  "heroImage": "C:\\Projects\\prospect-research\\nov22-ten\\passion-pside\\assets\\04.jpg",
+  "storyImage": "C:\\Projects\\prospect-research\\nov22-ten\\passion-pside\\assets\\01.jpg",
+  "galleryImages": [
+    "C:\\Projects\\prospect-research\\nov22-ten\\passion-pside\\assets\\01.jpg",
+    "C:\\Projects\\prospect-research\\nov22-ten\\passion-pside\\assets\\02.jpg",
+    "C:\\Projects\\prospect-research\\nov22-ten\\passion-pside\\assets\\03.jpg",
+    "C:\\Projects\\prospect-research\\nov22-ten\\passion-pside\\assets\\04.jpg",
+    "C:\\Projects\\prospect-research\\nov22-ten\\passion-pside\\assets\\06.jpg",
+    "C:\\Projects\\prospect-research\\nov22-ten\\passion-pside\\assets\\07.jpg",
+    "C:\\Projects\\prospect-research\\nov22-ten\\passion-pside\\assets\\08.jpg",
+    "C:\\Projects\\prospect-research\\nov22-ten\\passion-pside\\assets\\09.jpg",
+    "C:\\Projects\\prospect-research\\nov22-ten\\passion-pside\\assets\\10.jpg",
+    "C:\\Projects\\prospect-research\\nov22-ten\\passion-pside\\assets\\11.jpg",
+    "C:\\Projects\\prospect-research\\nov22-ten\\passion-pside\\assets\\12.jpg"
+  ],
+  "products": [
+    {
+      "id": "burgundy-collared-jacket",
+      "name": "Burgundy Collared Jacket",
+      "category": "Jackets & layers",
+      "description": "A burgundy collared button-front jacket styled over a dark top and trousers. Ask Passion Pside to confirm the exact garment, fit, colour, availability and price. Other clothing, shoes and accessories shown are styling references unless the store confirms otherwise.",
+      "images": [
+        "C:\\Projects\\prospect-research\\nov22-ten\\passion-pside\\assets\\01.jpg"
+      ],
+      "sourcePost": "https://www.instagram.com/passion.pside/reel/DgA4uLltqVl/",
+      "sourcePosts": [
+        "https://www.instagram.com/passion.pside/reel/DgA4uLltqVl/"
+      ],
+      "price": null,
+      "sizes": [
+        "Confirm with the store"
+      ]
+    },
+    {
+      "id": "olive-layered-edit",
+      "name": "Olive Layered Edit",
+      "category": "Styling edits",
+      "description": "An olive overshirt, light crewneck, pale jeans and checked scarf shown together in the store’s styling collage. Ask about each piece separately. Ask Passion Pside to confirm the exact garment, fit, colour, availability and price. Other clothing, shoes and accessories shown are styling references unless the store confirms otherwise.",
+      "images": [
+        "C:\\Projects\\prospect-research\\nov22-ten\\passion-pside\\assets\\02.jpg"
+      ],
+      "sourcePost": "https://www.instagram.com/passion.pside/p/DgAOqhfDVtn/",
+      "sourcePosts": [
+        "https://www.instagram.com/passion.pside/p/DgAOqhfDVtn/"
+      ],
+      "price": null,
+      "sizes": [
+        "Confirm with the store"
+      ]
+    },
+    {
+      "id": "light-stand-collar-edit",
+      "name": "Light Stand Collar Edit",
+      "category": "Shirts & layers",
+      "description": "A light stand-collar button-front shirt shown on a hanger with a striped inner layer and a patterned scarf. Ask Passion Pside to confirm the exact garment, fit, colour, availability and price. Other clothing, shoes and accessories shown are styling references unless the store confirms otherwise.",
+      "images": [
+        "C:\\Projects\\prospect-research\\nov22-ten\\passion-pside\\assets\\03.jpg"
+      ],
+      "sourcePost": "https://www.instagram.com/passion.pside/reel/Df-dIeQt8UC/",
+      "sourcePosts": [
+        "https://www.instagram.com/passion.pside/reel/Df-dIeQt8UC/"
+      ],
+      "price": null,
+      "sizes": [
+        "Confirm with the store"
+      ]
+    },
+    {
+      "id": "brown-scarf-layered-look",
+      "name": "Brown Scarf Layered Look",
+      "category": "Styling edits",
+      "description": "A brown long outer layer styled outdoors with pale trousers and a light patterned scarf. Ask Passion Pside to confirm the exact garment, fit, colour, availability and price. Other clothing, shoes and accessories shown are styling references unless the store confirms otherwise.",
+      "images": [
+        "C:\\Projects\\prospect-research\\nov22-ten\\passion-pside\\assets\\04.jpg"
+      ],
+      "sourcePost": "https://www.instagram.com/passion.pside/p/DgAOWGojZg7/",
+      "sourcePosts": [
+        "https://www.instagram.com/passion.pside/p/DgAOWGojZg7/"
+      ],
+      "price": null,
+      "sizes": [
+        "Confirm with the store"
+      ]
+    },
+    {
+      "id": "emblem-crewneck-edit",
+      "name": "Emblem Crewneck Edit",
+      "category": "Knitwear",
+      "description": "A light crewneck top with a small triangular emblem, alongside the store’s folded-top colour reference photograph. Confirm which colours are currently available. Ask Passion Pside to confirm the exact garment, fit, colour, availability and price. Other clothing, shoes and accessories shown are styling references unless the store confirms otherwise.",
+      "images": [
+        "C:\\Projects\\prospect-research\\nov22-ten\\passion-pside\\assets\\06.jpg",
+        "C:\\Projects\\prospect-research\\nov22-ten\\passion-pside\\assets\\07.jpg"
+      ],
+      "sourcePost": "https://www.instagram.com/passion.pside/reel/Df7u7a_NmVl/",
+      "sourcePosts": [
+        "https://www.instagram.com/passion.pside/reel/Df7u7a_NmVl/",
+        "https://www.instagram.com/passion.pside/p/Df9and7DcAT/"
+      ],
+      "price": null,
+      "sizes": [
+        "Confirm with the store"
+      ]
+    },
+    {
+      "id": "cable-knit-zip-edit",
+      "name": "Cable Knit Zip Edit",
+      "category": "Knitwear",
+      "description": "Textured cable-knit zip-neck sweaters photographed in burgundy, orange and a stacked colour edit. Ask the store about your preferred version. Ask Passion Pside to confirm the exact garment, fit, colour, availability and price. Other clothing, shoes and accessories shown are styling references unless the store confirms otherwise.",
+      "images": [
+        "C:\\Projects\\prospect-research\\nov22-ten\\passion-pside\\assets\\10.jpg",
+        "C:\\Projects\\prospect-research\\nov22-ten\\passion-pside\\assets\\08.jpg",
+        "C:\\Projects\\prospect-research\\nov22-ten\\passion-pside\\assets\\09.jpg"
+      ],
+      "sourcePost": "https://www.instagram.com/passion.pside/p/Df4zrxnDXDq/",
+      "sourcePosts": [
+        "https://www.instagram.com/passion.pside/p/Df4zrxnDXDq/",
+        "https://www.instagram.com/passion.pside/reel/Df40Se_NC0L/",
+        "https://www.instagram.com/passion.pside/reel/Df2diAJNVRX/"
+      ],
+      "price": null,
+      "sizes": [
+        "Confirm with the store"
+      ]
+    },
+    {
+      "id": "pale-straight-trousers",
+      "name": "Pale Straight Trousers",
+      "category": "Trousers",
+      "description": "Pale straight-leg trousers shown with white shoes in a close-up styling photograph. Ask Passion Pside to confirm the exact garment, fit, colour, availability and price. Other clothing, shoes and accessories shown are styling references unless the store confirms otherwise.",
+      "images": [
+        "C:\\Projects\\prospect-research\\nov22-ten\\passion-pside\\assets\\11.jpg"
+      ],
+      "sourcePost": "https://www.instagram.com/passion.pside/p/Dfy30FGDdhd/",
+      "sourcePosts": [
+        "https://www.instagram.com/passion.pside/p/Dfy30FGDdhd/"
+      ],
+      "price": null,
+      "sizes": [
+        "Confirm with the store"
+      ]
+    },
+    {
+      "id": "beige-zip-coordinated-look",
+      "name": "Beige Zip Coordinated Look",
+      "category": "Coordinated looks",
+      "description": "A beige zip-neck top and matching-looking trousers photographed on a mannequin with a crossbody bag and shoes. Confirm whether garments are sold together or individually. Ask Passion Pside to confirm the exact garment, fit, colour, availability and price. Other clothing, shoes and accessories shown are styling references unless the store confirms otherwise.",
+      "images": [
+        "C:\\Projects\\prospect-research\\nov22-ten\\passion-pside\\assets\\12.jpg"
+      ],
+      "sourcePost": "https://www.instagram.com/passion.pside/p/Dfy3EXfjfBa/",
+      "sourcePosts": [
+        "https://www.instagram.com/passion.pside/p/Dfy3EXfjfBa/"
+      ],
+      "price": null,
+      "sizes": [
+        "Confirm with the store"
+      ]
+    }
+  ],
+  "activityEvidence": {
+    "source": "https://www.instagram.com/passion.pside/",
+    "latestSource": "https://www.instagram.com/passion.pside/reel/DgA4uLltqVl/",
+    "latestDate": "2026-11-21",
+    "note": "Root directly observed 48K followers on the public Instagram profile and dated November 21, 20 and 19 public grid images on November 22, 2026. This establishes recent visible activity."
+  },
+  "websiteCheck": {
+    "result": "No matching official website or online shop found in the reviewed public profile link and bounded brand, handle and public-contact searches. This is a bounded search result, not proof that an unlisted site cannot exist.",
+    "queries": [
+      "\"PASSION.PSIDE\" website Lebanon",
+      "\"Passion Pside\" shop Lebanon",
+      "\"PASSION.PSIDE\" \"79066060\"",
+      "\"Passion Pside\" \"03032525\""
+    ],
+    "checkedDate": "2026-11-22",
+    "sources": [
+      "https://www.instagram.com/passion.pside/",
+      "https://hiveinfluence.io/top-influencers/instagram/menswear/lebanon",
+      "https://www.yasour.org/43881"
+    ],
+    "primaryObservation": "Root observed the owner account’s public profile with 48K followers, showroom details and a sole WhatsApp link wa.me/96179066060; no official shop or website link was observed."
+  },
+  "imageProvenance": [
+    {
+      "path": "C:\\Projects\\prospect-research\\nov22-ten\\passion-pside\\assets\\01.jpg",
+      "sourcePost": "https://www.instagram.com/passion.pside/reel/DgA4uLltqVl/",
+      "sourceUrl": "https://scontent.cdninstagram.com/v/t51.71878-15/920374010_1469418981810723_6166270014371370906_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=109&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=bxctQO8AwakQ7kNvwFIKXwT&_nc_oc=Adp4_t4jJD5NfcKMuR-z1_SRZB5YW4jMJpooS_o6mvKHGlfUo23vJwSPwDDCFj0-Z6g&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=f0rFy7lgeW6eOSD1AOf5Uw&_nc_ss=7ba8c&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQSOrvUrRu4NBSl9DjIFQhQclYqFVV2CjQUhUMUTahzeEg&oe=6B088C55",
+      "alt": "Video by PASSION.PSIDE on November 21, 2026. May be an image of one or more people, beard, leather, jacket, coat and text.",
+      "width": 361,
+      "height": 640,
+      "sha256": "d02a54d847b7db99b929ef8b79de689765d921950fc952f43ce361f30c48d97e",
+      "collectedDate": "2026-11-22",
+      "method": "Root CUA pageAssets public Instagram rendered-image export; native still or Reel-cover image, no extracted frames"
+    },
+    {
+      "path": "C:\\Projects\\prospect-research\\nov22-ten\\passion-pside\\assets\\02.jpg",
+      "sourcePost": "https://www.instagram.com/passion.pside/p/DgAOqhfDVtn/",
+      "sourceUrl": "https://scontent.cdninstagram.com/v/t51.82787-15/912148475_18582279679076653_2200667572153340119_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=108&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=n3FRa1VEBq4Q7kNvwG-Z9_A&_nc_oc=Ado_jME8WQZHMAyNr1eFbMjVe2eamTq4BXq1QJHRLGPzQ0-bFOxc1wtAbtSlDBy7_Y8&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=f0rFy7lgeW6eOSD1AOf5Uw&_nc_ss=7ba8c&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQTBY4y_e2wptfkKoH-CvaSUY0vTq36BNV63hrbkyeT1Lg&oe=6B08B5D6",
+      "alt": "Photo by PASSION.PSIDE on November 21, 2026.",
+      "width": 511,
+      "height": 640,
+      "sha256": "f99cfbb9a3529f61fcd154c067dd5de40e7774e03a6083b090a35650c0e2c280",
+      "collectedDate": "2026-11-22",
+      "method": "Root CUA pageAssets public Instagram rendered-image export; native still or Reel-cover image, no extracted frames"
+    },
+    {
+      "path": "C:\\Projects\\prospect-research\\nov22-ten\\passion-pside\\assets\\03.jpg",
+      "sourcePost": "https://www.instagram.com/passion.pside/reel/Df-dIeQt8UC/",
+      "sourceUrl": "https://scontent.cdninstagram.com/v/t51.82787-15/917383922_18582279544076653_8369271587823142846_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=102&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=F7VT4qeEZgcQ7kNvwGELw95&_nc_oc=Adrh8f4Nd4LNriLw3BtopFcPAaYyz9SqbVSNwgv-Sf25b9oL6NTsDr0c5XaoxVXOHwY&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=f0rFy7lgeW6eOSD1AOf5Uw&_nc_ss=7ba8c&_nc_ct=RQosPBUKFQwAAAA&oh=00_AQRdpj9eAu4flNnxkJqbQqR0nKVHe8lDml58SGaNXRT9sg&oe=6B08BCBA",
+      "alt": "Video by PASSION.PSIDE on November 20, 2026. May be an image of duffle coat, scarf, overcoat, cloak, shawl, bath robe and text.",
+      "width": 360,
+      "height": 640,
+      "sha256": "ec252efd3a8d06e15bf525b8e8136152cd4a1bbe9194e63f8eab35d93fe54dbb",
+      "collectedDate": "2026-11-22",
+      "method": "Root CUA pageAssets public Instagram rendered-image export; native still or Reel-cover image, no extracted frames"
+    },
+    {
+      "path": "C:\\Projects\\prospect-research\\nov22-ten\\passion-pside\\assets\\04.jpg",
+      "sourcePost": "https://www.instagram.com/passion.pside/p/DgAOWGojZg7/",
+      "sourceUrl": "https://scontent.cdninstagram.com/v/t51.82787-15/917332158_18582278404076653_4542366236681337610_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=103&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=c8NkEoyw3OAQ7kNvwFMKoPd&_nc_oc=Ado5mBRFqPf1RSA19aPwVMq9PXhZWofbBnIUkkjvgurdQIeApPxmmay5IeVj2Np4J9I&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=f0rFy7lgeW6eOSD1AOf5Uw&_nc_ss=7ba8c&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQTQdBPP6PjrXe4klmY9q0s5_u7ecbl1IT0gHUX31hfMQQ&oe=6B08A19F",
+      "alt": "Photo by PASSION.PSIDE on November 21, 2026.",
+      "width": 511,
+      "height": 640,
+      "sha256": "e1bbdbada42da48a3fda71d6d477c351183c8861108397482e7607b0f37054e0",
+      "collectedDate": "2026-11-22",
+      "method": "Root CUA pageAssets public Instagram rendered-image export; native still or Reel-cover image, no extracted frames"
+    },
+    {
+      "path": "C:\\Projects\\prospect-research\\nov22-ten\\passion-pside\\assets\\06.jpg",
+      "sourcePost": "https://www.instagram.com/passion.pside/reel/Df7u7a_NmVl/",
+      "sourceUrl": "https://scontent.cdninstagram.com/v/t51.82787-15/916887087_18582000280076653_1570118757330183310_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=106&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=auXjPxguk-gQ7kNvwFVER-Z&_nc_oc=AdrC_Zj0XdHmAPelzhQMpmM290QmrXETQ3gU0Bpi_SG5tnGkSOLqb5Vfv3Rj2X7fzgc&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=f0rFy7lgeW6eOSD1AOf5Uw&_nc_ss=7ba8c&_nc_ct=RQosPBUKFQwAAAA&oh=00_AQQ59j9ix_QYCUAGj40bWw9wy7BCFxpqyzn6nECHJs32Hw&oe=6B08A58F",
+      "alt": "Video by PASSION.PSIDE on November 19, 2026. May be an image of one or more people, beard, bolo tie, necklace and text.",
+      "width": 360,
+      "height": 640,
+      "sha256": "0fd14da8f804b5df16ed265d6f1802f2d90b38adafe842b9cb5887a19c7b9a6a",
+      "collectedDate": "2026-11-22",
+      "method": "Root CUA pageAssets public Instagram rendered-image export; native still or Reel-cover image, no extracted frames"
+    },
+    {
+      "path": "C:\\Projects\\prospect-research\\nov22-ten\\passion-pside\\assets\\07.jpg",
+      "sourcePost": "https://www.instagram.com/passion.pside/p/Df9and7DcAT/",
+      "sourceUrl": "https://scontent.cdninstagram.com/v/t51.82787-15/916887086_18581999833076653_2980022087318927665_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=105&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=XjjBTpiSvLUQ7kNvwFbBL7j&_nc_oc=AdrAdFM6cY6EK8jyDmTdo9V1uvlMCBtvNgNbdqlmKW_sVypej2BeMA3IUcMH8spmwqY&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=f0rFy7lgeW6eOSD1AOf5Uw&_nc_ss=7ba8c&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQRuiyqyEn-pzJ_RrpOAFbyy9WAfx4Kx-qfM2HFQdQVmrQ&oe=6B089A61",
+      "alt": "Photo by PASSION.PSIDE on November 20, 2026.",
+      "width": 511,
+      "height": 640,
+      "sha256": "13b59ebfb3d2de835caf22b6a7e1099ef5bc7f7a702b958fc0412c89063baec8",
+      "collectedDate": "2026-11-22",
+      "method": "Root CUA pageAssets public Instagram rendered-image export; native still or Reel-cover image, no extracted frames"
+    },
+    {
+      "path": "C:\\Projects\\prospect-research\\nov22-ten\\passion-pside\\assets\\08.jpg",
+      "sourcePost": "https://www.instagram.com/passion.pside/reel/Df40Se_NC0L/",
+      "sourceUrl": "https://scontent.cdninstagram.com/v/t51.82787-15/913407427_1658655752280952_5052175389065522565_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=110&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=lo6vAU7n8H0Q7kNvwHymhbX&_nc_oc=Adr-FIIB0c8uubsj7s6k9DWeLRr-MAaB_ctd6VD1K6RgDD-qweAarZVv12oNQPmJauQ&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=f0rFy7lgeW6eOSD1AOf5Uw&_nc_ss=7ba8c&_nc_ct=RQosPBUKFQwAAAA&oh=00_AQROUoPq5YL9htefCyebipoClcdPGNuws4xMoQJAwME6iQ&oe=6B08B6B7",
+      "alt": "Video by PASSION.PSIDE on November 18, 2026. May be an image of fleece, shawl, blanket, knit, wool, sweater and text.",
+      "width": 361,
+      "height": 640,
+      "sha256": "7fb15ee62132a2cec0d729e965d890124c4d1efba6e23765da59dac8c3cf40c2",
+      "collectedDate": "2026-11-22",
+      "method": "Root CUA pageAssets public Instagram rendered-image export; native still or Reel-cover image, no extracted frames"
+    },
+    {
+      "path": "C:\\Projects\\prospect-research\\nov22-ten\\passion-pside\\assets\\09.jpg",
+      "sourcePost": "https://www.instagram.com/passion.pside/reel/Df2diAJNVRX/",
+      "sourceUrl": "https://scontent.cdninstagram.com/v/t51.82787-15/906102514_18581400730076653_6378596525086320234_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=111&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=u4da3pnGU60Q7kNvwGEKfwq&_nc_oc=AdpvH3vbSeISdRmIXahCjOnfOxBTABbA3SiRNr3ddvwOcy5qDtld219PHKAUmJxcSMI&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=f0rFy7lgeW6eOSD1AOf5Uw&_nc_ss=7ba8c&_nc_ct=RQosPBUKFQwAAAA&oh=00_AQQu3gcklI-uKkF9kToIvc9RRV8LmpDXgJWUzsDJncvVgw&oe=6B088E64",
+      "alt": "Video by PASSION.PSIDE on November 17, 2026. May be an image of knit, blanket, crochet, sweater, fleece, wool, turtleneck and text.",
+      "width": 360,
+      "height": 640,
+      "sha256": "0a0a3e0673e8128fff48ad2fdea9509314fe191bdedcbc23fbeed3040cf40c15",
+      "collectedDate": "2026-11-22",
+      "method": "Root CUA pageAssets public Instagram rendered-image export; native still or Reel-cover image, no extracted frames"
+    },
+    {
+      "path": "C:\\Projects\\prospect-research\\nov22-ten\\passion-pside\\assets\\10.jpg",
+      "sourcePost": "https://www.instagram.com/passion.pside/p/Df4zrxnDXDq/",
+      "sourceUrl": "https://scontent.cdninstagram.com/v/t51.82787-15/912751614_18581608225076653_1211381534177101302_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=104&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=x-ZJjdV3JOgQ7kNvwGvZMCN&_nc_oc=AdptFqoyUEyUDXK36KPmy2gVzzjV0V5qnMZMA6UjNtjuvnGb7jlREg43ivG2xSTPZqA&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=f0rFy7lgeW6eOSD1AOf5Uw&_nc_ss=7ba8c&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQQTMBEKdaKjXUUh3--dtFKAMv0obrAQH6rYQ9Tyc65gYg&oe=6B08A3D7",
+      "alt": "Photo by PASSION.PSIDE on November 18, 2026. May be an image of text.",
+      "width": 511,
+      "height": 640,
+      "sha256": "679fa271019c4459883299a3351b925a2d27a03d480207243d275774e2ce11c8",
+      "collectedDate": "2026-11-22",
+      "method": "Root CUA pageAssets public Instagram rendered-image export; native still or Reel-cover image, no extracted frames"
+    },
+    {
+      "path": "C:\\Projects\\prospect-research\\nov22-ten\\passion-pside\\assets\\11.jpg",
+      "sourcePost": "https://www.instagram.com/passion.pside/p/Dfy30FGDdhd/",
+      "sourceUrl": "https://scontent.cdninstagram.com/v/t51.82787-15/907465240_18580957732076653_4596139750140188698_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=101&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=oIg9cPXIKy0Q7kNvwGi0ctV&_nc_oc=Ado9OLw0sksmCU-2ar9fjadwmdQ8hzHBgI4tkXnzwb1e8r-KwTxm_F7_CgSyUlhMQxA&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=f0rFy7lgeW6eOSD1AOf5Uw&_nc_ss=7ba8c&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQRbmEPAKRSq0BNmduW5PijltfU7pNP90ILb984zTMo5Cw&oe=6B08A4D8",
+      "alt": "Photo by PASSION.PSIDE on November 15, 2026. May be an image of text.",
+      "width": 480,
+      "height": 640,
+      "sha256": "7afb4b6f50d04be19d178576d6c5d4201ecc5f2e3c9bf914428707271a3965df",
+      "collectedDate": "2026-11-22",
+      "method": "Root CUA pageAssets public Instagram rendered-image export; native still or Reel-cover image, no extracted frames"
+    },
+    {
+      "path": "C:\\Projects\\prospect-research\\nov22-ten\\passion-pside\\assets\\12.jpg",
+      "sourcePost": "https://www.instagram.com/passion.pside/p/Dfy3EXfjfBa/",
+      "sourceUrl": "https://scontent.cdninstagram.com/v/t51.82787-15/907465252_18580955635076653_1964248672031589019_n.jpg?stp=dst-jpg_e35_s640x640_tt6&_nc_cat=100&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=j0sOpzFtvoIQ7kNvwHNNAbT&_nc_oc=AdreUedn99u0JAVZ2sc-FpYdRjG0RXp9EqXl929ce6V9vWUB6lFfUmnJJFRdYEjL8A4&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=f0rFy7lgeW6eOSD1AOf5Uw&_nc_ss=7ba8c&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQS4ZqeGGrUFtmIrRcjGGbTr7qTEHaWiSw8f_aW3FsVXsA&oe=6B089F32",
+      "alt": "Photo by PASSION.PSIDE on November 15, 2026. May be an image of text.",
+      "width": 511,
+      "height": 640,
+      "sha256": "726bfb2bd36324fcd0657b2c87fed2f25ef9d7bb09820522f47ea82d2fe3c523",
+      "collectedDate": "2026-11-22",
+      "method": "Root CUA pageAssets public Instagram rendered-image export; native still or Reel-cover image, no extracted frames"
+    }
+  ],
+  "imageNotes": "Eleven usable owner-account still photographs from twelve rendered Instagram grid images exported by root using pageAssets. Item 05 is a repetitive nine-panel mood collage and is intentionally excluded from the site. Some files are native Reel-cover JPEGs; no video frames were extracted. Product groups describe photographed styling only. No prices, stock levels, material composition, authenticity, garment bundles or size ranges are inferred. Use portrait-contain layouts for low-resolution portrait covers. The native still at item 04 is the strongest hero candidate."
+}
